@@ -1,0 +1,43 @@
+<html>
+<head>
+<style>
+.cetakKartu {
+background-color:lightblue;
+width:200px;
+}
+</style>
+<div class="mesin"
+<h2>Mesin Cetak Kartu</h2>
+
+<p>Masukkan namamu:</p>
+<input type="text" id="kotakInput" placeholder="Ketik namamu...">
+
+<p>Masukkan jabatan:</p>
+<input type="text" id="inputJabatan" placehorder="Ketik jabatanmu...">
+
+<button onClick="cetakKartu()">🖨️ Cetak!</button>
+</div>
+
+<br>
+
+<div id="kartu" class="kartu-kosong">
+<p>Kartu Nama Pengembang:</p>
+<h1 id="teksNama">???</h1>
+<p id="teksJabatan">Web Developer Junior</p>
+</div>
+
+<script>
+function cetakKartu(){
+let namaku = document.getElementById('kotakInput').value;
+document.getElementById('teksNama').innerText = namaku;
+
+let jabatanku = document.getElementById('inputJabatan').value;
+document.getElementById('teksJabatan').innerText = jabatanku;
+
+let bentukKartu = document.getElementById('kartu');
+bentukKartu.className = 'kartu-jadi';
+}
+
+</script>
+</head>
+</html>
